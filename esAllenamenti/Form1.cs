@@ -42,6 +42,20 @@ namespace esAllenamenti
             LeggiFile();
             cmb_tipo.DataSource = Enum.GetValues(typeof(attività));
         }
+        private void txt_luogo_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (char.IsDigit(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+        }
+        private void txt_durata_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsDigit(e.KeyChar))
+            {
+                e.Handled = true; 
+            }
+        }
         private void btn_aggiugi_Click(object sender, EventArgs e)
         { 
             luogo = txt_luogo.Text;

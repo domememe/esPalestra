@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             this.pnl_palestra = new System.Windows.Forms.Panel();
+            this.btn_verifica = new System.Windows.Forms.Button();
             this.btn_aggiugi = new System.Windows.Forms.Button();
             this.btn_luoghiall = new System.Windows.Forms.Button();
             this.btn_durataall = new System.Windows.Forms.Button();
@@ -41,7 +42,6 @@
             this.txt_durata = new System.Windows.Forms.TextBox();
             this.lst_allenamenti = new System.Windows.Forms.ListBox();
             this.lbl_allenamenti = new System.Windows.Forms.Label();
-            this.btn_verifica = new System.Windows.Forms.Button();
             this.pnl_palestra.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -63,6 +63,16 @@
             this.pnl_palestra.Name = "pnl_palestra";
             this.pnl_palestra.Size = new System.Drawing.Size(668, 369);
             this.pnl_palestra.TabIndex = 0;
+            // 
+            // btn_verifica
+            // 
+            this.btn_verifica.Location = new System.Drawing.Point(444, 68);
+            this.btn_verifica.Name = "btn_verifica";
+            this.btn_verifica.Size = new System.Drawing.Size(147, 78);
+            this.btn_verifica.TabIndex = 12;
+            this.btn_verifica.Text = "Verifica se ci sono 3 allenamenti dello stesso tipo consecutivi\r\n";
+            this.btn_verifica.UseVisualStyleBackColor = true;
+            this.btn_verifica.Click += new System.EventHandler(this.btn_verifica_Click);
             // 
             // btn_aggiugi
             // 
@@ -136,6 +146,7 @@
             this.txt_luogo.Name = "txt_luogo";
             this.txt_luogo.Size = new System.Drawing.Size(100, 22);
             this.txt_luogo.TabIndex = 3;
+            this.txt_luogo.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_luogo_KeyPress);
             // 
             // lbl_durata
             // 
@@ -152,6 +163,7 @@
             this.txt_durata.Name = "txt_durata";
             this.txt_durata.Size = new System.Drawing.Size(100, 22);
             this.txt_durata.TabIndex = 1;
+            this.txt_durata.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_durata_KeyPress);
             // 
             // lst_allenamenti
             // 
@@ -170,16 +182,6 @@
             this.lbl_allenamenti.Size = new System.Drawing.Size(77, 16);
             this.lbl_allenamenti.TabIndex = 1;
             this.lbl_allenamenti.Text = "Allenamenti";
-            // 
-            // btn_verifica
-            // 
-            this.btn_verifica.Location = new System.Drawing.Point(444, 68);
-            this.btn_verifica.Name = "btn_verifica";
-            this.btn_verifica.Size = new System.Drawing.Size(147, 78);
-            this.btn_verifica.TabIndex = 12;
-            this.btn_verifica.Text = "Verifica se ci sono 3 allenamenti dello stesso tipo consecutivi\r\n";
-            this.btn_verifica.UseVisualStyleBackColor = true;
-            this.btn_verifica.Click += new System.EventHandler(this.btn_verifica_Click);
             // 
             // Form1
             // 
